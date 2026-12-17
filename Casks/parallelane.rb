@@ -1,6 +1,6 @@
 cask "parallelane" do
-  version "1.10.1"
-  sha256 "aaedc3e285bd3284e77dc26cf7a5f62cdae61a11e126e38f0c229f68755dc63a"
+  version "1.10.2"
+  sha256 "2a5b948c1fbabc4d463d603fdea1c2a6d481c602e7e8a3c995b3626841f48f2f"
 
   url "https://releases.parallelane.com/#{version}/ParalleLane-#{version}.dmg"
   name "ParalleLane"
